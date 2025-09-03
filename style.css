@@ -1,0 +1,217 @@
+/* General styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: 'Arial', sans-serif;
+
+}
+
+body {
+
+  background-color: #f3e8f9; /* Light purple background */
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Navbar */
+
+header {
+
+  background: #c084fc; /* Purple navbar */
+
+  padding: 15px 40px;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+nav .logo {
+
+  font-size: 24px;
+
+  color: #fff;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+nav ul li a {
+
+  text-decoration: none;
+
+  color: #fff;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+}
+
+nav ul li a:hover {
+
+  color: #ffe4fa;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  text-align: center;
+
+  padding: 100px 20px;
+
+  background: #e9d5ff;
+
+}
+
+.hero h2 span {
+
+  color: #9333ea; /* Dark purple */
+
+}
+
+.hero p {
+
+  margin-top: 10px;
+
+  font-size: 18px;
+
+}
+
+/* Sections */
+
+.section {
+
+  padding: 60px 20px;
+
+  text-align: center;
+
+}
+
+.section h2 {
+
+  font-size: 28px;
+
+  margin-bottom: 20px;
+
+  color: #6b21a8;
+
+}
+
+/* Skills */
+
+.skills-list {
+
+  list-style: none;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 15px;
+
+}
+
+.skills-list li {
+
+  background: #d8b4fe;
+
+  padding: 10px 20px;
+
+  border-radius: 25px;
+
+  font-weight: bold;
+
+  color: #4c1d95;
+
+}
+
+/* Projects */
+
+.project-card {
+
+  background: #ede9fe;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  max-width: 400px;
+
+  margin: 0 auto;
+
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+
+}
+
+.project-card h3 {
+
+  color: #7e22ce;
+
+}
+
+.project-card a {
+
+  display: inline-block;
+
+  margin-top: 10px;
+
+  padding: 10px 15px;
+
+  background: #9333ea;
+
+  color: #fff;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+}
+
+.project-card a:hover {
+
+  background: #7e22ce;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #c084fc;
+
+  color: #fff;
+
+}
